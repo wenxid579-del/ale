@@ -123,10 +123,4 @@ For IMT-S, pass `--model-size s` and the corresponding IMT-S checkpoint. Output 
 
 If training used a non-default number of foreground classes, pass the matching total number of output classes to inference with `--num-classes` (foreground classes plus background).
 
-## Notes
 
-- `requirements.txt` pins the Python dependencies and the PyTorch/CUDA wheel pair. The Mamba package is installed from the bundled `mamba-2.2.4/` source rather than from PyPI.
-- A checkpoint's architecture must match `--model-size`; IMT-S and IMT-M checkpoints are not interchangeable.
-- Dataset images and masks must have matching filenames, for example `image_001.jpg` and `image_001.png`.
-- Only load checkpoints you trust. The scripts load full training checkpoints, including optimizer state and saved arguments.
-- The model includes auxiliary segmentation heads, but the current `train_utils/train_and_eval.py` criterion computes loss from `out` only. These commands run the current code; they do not establish exact reproduction of the paper's deep-supervision loss or reported metrics.

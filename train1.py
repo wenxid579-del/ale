@@ -8,7 +8,7 @@ import numpy as np
 import torch
 
 from src.resnet_mamba_unet_flexible2 import create_resnet_mamba_unet_flexible
-from train_utils.train_and_eval import train_one_epoch, evaluate, create_lr_scheduler
+from train_utils.train_and_eval2 import train_one_epoch, evaluate, create_lr_scheduler
 from my_dataset import DUTSDataset
 import transforms as T
 
